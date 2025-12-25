@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --btnbgcolor: red;
+  --textcolor: white;
+}
+
+.nav {
+  max-width: 1276px;
+  max-height: 42.75px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.nav .logo {
+  max-width: 76px;
+}
+
+.nav .logo img {
+  width: 100%;
+}
+
+.nav .menu ul,
+.nav .menu ul a,
+.nav .menu ul li {
+  list-style: none;
+  text-decoration: none;
+  display: flex;
+  max-width: 333px;
+  gap: 24px;
+}
+
+.nav .btn {
+  display: flex;
+  justify-content: center;
+}
+
+.nav .btn button {
+  width: 76px;
+  background-color: var(--btnbgcolor);
+  color: var(--textcolor);
+  border: none;
+  height: 31px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero {
+  width: 1276px;
+  height: 634px;
+  margin: auto;
+  gap: 10;
+  padding: 0;
+  justify-content: flex-start;
+  align-items: center;
+  display: flex;
+  opacity: 100%;
+}
+
+.hero .right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 595px;
+}
+
+.hero .right .heading {
+  height: 306px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  line-height: 102px;
+  letter-spacing: 0;
+  font-size: 108px;
+  opacity: 0.7;
+}
+
+.hero .right .text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0;
+  color: gray;
+  width: 404px;
+  height: 91px;
+}
+
+.hero .right .link {
+  width: 331px;
+  display: flex;
+  gap: 40px;
+}
+
+.hero .right .link .shop-now {
+  height: 41px;
+  width: 150px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  background-color: var(--btnbgcolor);
+  border: none;
+  cursor: pointer;
+}
+
+.hero .right .link .category {
+  border: 2px solid gray;
+  width: 150px;
+  height: 41px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  color: gray;
+  cursor: pointer;
+}
+
+.hero .right .logos {
+  width: 131px;
+  height: 67px;
+  display: flex;
+  gap: 16px;
+  justify-content: flex-start;
+  padding: 0;
+  opacity: 100%;
+  border-radius: 0;
+  color: gray;
+  flex-direction: column;
+}
+
+.hero .right .logos p {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  width: 131px;
+  height: 19px;
+}
+
+.hero .right .logos .logo-name {
+  display: flex;
+  gap: 16px;
+  width: 80px;
+  height: 32px;
+  align-items: center;
+  opacity: 100%;
+}
+
+.hero .right .logos .logo-name img {
+  width: 32px;
+  height: 32px;
+  opacity: 100%;
+  cursor: pointer;
+}
+
+.hero .left {
+  width: 530px;
+  height: 487.06px;
+  opacity: 100%;
+}
+
+.hero .left img {
+  filter: drop-shadow(0px 25px 40px rgba(0, 0, 0, 0.35))
+}
